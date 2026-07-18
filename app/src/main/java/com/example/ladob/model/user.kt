@@ -5,6 +5,6 @@ import java.util.UUID
 
 @Serializable
 data class user(
-    val id: Int,
+    val id: String,
     val username: String
 )
